@@ -1,0 +1,1063 @@
+﻿Código;Campo;Anterior;Oficial
+007574;dimensions;1250 × 1000 × 1390 mm;1250x1000x1390mm
+007552;kw;;15.0
+007552;m3min;;1.96
+007552;weight;;306.0
+007552;dimensions;;1080x750x1010mm
+007552;connection;;"3/4"" BSP"
+007552;ip;;IP 23
+007552;phase;Não informado;Trifásico
+007552;hz;;60
+007552;transmission;;Direct Drive
+007554;kw;;15.0
+007554;m3min;;1.96
+007554;weight;;306.0
+007554;dimensions;;1080x750x1010mm
+007554;connection;;"3/4"" BSP"
+007554;ip;;IP 23
+007554;phase;Não informado;Trifásico
+007554;hz;;60
+007554;transmission;;Direct Drive
+007556;pcm;None;121.0
+007556;kw;;22.0
+007556;m3min;;3.43
+007556;weight;;420.0
+007556;dimensions;;1120x880x1200mm
+007556;connection;;"1"""
+007556;ip;;IP 23
+007556;phase;Não informado;Trifásico
+007556;hz;;60
+007556;transmission;;Direct Drive
+007558;pcm;None;121.0
+007558;kw;;22.0
+007558;m3min;;3.43
+007558;weight;;420.0
+007558;dimensions;;1120x880x1200mm
+007558;connection;;"1"""
+007558;ip;;IP 23
+007558;phase;Não informado;Trifásico
+007558;hz;;60
+007558;transmission;;Direct Drive
+007572;pcm;None;216.0
+007572;kw;;37.0
+007572;m3min;;6.12
+007572;weight;;640.0
+007572;dimensions;;1000x1500x1390mm
+007572;connection;;"1.1/2"" BSP"
+007572;ip;;IP 23
+007572;phase;Não informado;Trifásico
+007572;hz;;60
+007572;transmission;;Direct Drive
+007628;pcm;None;216.0
+007628;kw;;37.0
+007628;m3min;;6.12
+007628;weight;;640.0
+007628;dimensions;;1000x1500x1390mm
+007628;connection;;"1.1/2"" BSP"
+007628;ip;;IP 23
+007628;phase;Não informado;Trifásico
+007628;hz;;60
+007628;transmission;;Direct Drive
+007564;kw;;30.0
+007564;m3min;;4.38
+007564;weight;;553.0
+007564;dimensions;;1250x1000x1390mm
+007564;connection;;"1.1/2"""
+007564;ip;;IP 23
+007564;phase;Não informado;Trifásico
+007564;hz;;60
+007564;transmission;;Direct Drive
+007566;kw;;30.0
+007566;m3min;;4.38
+007566;weight;;553.0
+007566;dimensions;;1250x1000x1390mm
+007566;connection;;"1.1/2"""
+007566;ip;;IP 23
+007566;phase;Não informado;Trifásico
+007566;hz;;60
+007566;transmission;;Direct Drive
+008560;m3min;;2.58
+008560;weight;430;380.0
+008560;dimensions;1280 × 850 × 1160 mm;1280x850x1160mm
+008560;ip;IP55;IP 23
+008560;transmission;;Direct Drive
+008737;m3min;;2.58
+008737;weight;430;380.0
+008737;dimensions;1280 × 850 × 1160 mm;1280x850x1160mm
+008737;ip;IP55;IP 23
+008737;transmission;;Direct Drive
+008495;pcm;None;167.0
+008495;m3min;;4.74
+008495;connection;"1 1/2"" BSP";"1.1/2"" BSP"
+008495;ip;IP55;IP 23
+008495;transmission;;Direct Drive
+008561;m3min;;7.42
+008561;dimensions;1680 × 1150 × 1440 mm;1680x1150x1440mm
+008561;ip;IP55;IP 23
+008561;transmission;;Direct Drive
+004172;kw;;7.5
+004172;m3min;;1.0
+004172;weight;;345.0
+004172;dimensions;;1220x685x1580mm
+004172;connection;;"1"""
+004172;phase;Não informado;Trifásico
+004172;hz;;60
+004172;transmission;;Correia
+004194;kw;;7.5
+004194;m3min;;1.0
+004194;weight;;345.0
+004194;dimensions;;1220x685x1580mm
+004194;connection;;"1"""
+004194;phase;Não informado;Trifásico
+004194;hz;;60
+004194;transmission;;Correia
+009037;pcm;None;50.0
+009037;kw;;15.0
+009037;m3min;;1.42
+009037;weight;;340.0
+009037;dimensions;;1000x820x1160mm
+009037;connection;;"3/4"" BSP"
+009037;ip;;N/A
+009037;phase;Não informado;Trifásico
+009037;hz;;60
+009037;transmission;;Direct Coupling
+009039;pcm;None;50.0
+009039;kw;;15.0
+009039;m3min;;1.42
+009039;weight;;340.0
+009039;dimensions;;1000x820x1160mm
+009039;connection;;"3/4"" BSP"
+009039;ip;;N/A
+009039;phase;Não informado;Trifásico
+009039;hz;;60
+009039;transmission;;Direct Coupling
+004301;kw;;7.5
+004301;m3min;;0.81
+004301;weight;;345.0
+004301;dimensions;;1220x685x1580mm
+004301;connection;;"1"""
+004301;phase;Não informado;Trifásico
+004301;hz;;60
+004301;transmission;;Correia
+004303;kw;;7.5
+004303;m3min;;0.81
+004303;weight;;345.0
+004303;dimensions;;1220x685x1580mm
+004303;connection;;"1"""
+004303;phase;Não informado;Trifásico
+004303;hz;;60
+004303;transmission;;Correia
+000638;kw;;11.0
+000638;m3min;;1.63
+000638;weight;;540.0
+000638;dimensions;;1704x720x1835mm
+000638;connection;;"1"""
+000638;phase;Não informado;Trifásico
+000638;hz;;60
+000638;transmission;;Correia
+000671;kw;;11.0
+000671;m3min;;1.63
+000671;weight;;540.0
+000671;dimensions;;1704x720x1835mm
+000671;connection;;"1"""
+000671;phase;Não informado;Trifásico
+000671;hz;;60
+000671;transmission;;Correia
+008038;pcm;None;74.0
+008038;kw;;22.0
+008038;m3min;;2.1
+008038;weight;;353.0
+008038;dimensions;;1000x820x1160mm
+008038;connection;;"1.1/4"" BSP"
+008038;ip;;IP 55
+008038;phase;Não informado;Trifásico
+008038;hz;;60
+008038;transmission;;Direct Coupling
+000620;kw;;11.0
+000620;m3min;;1.45
+000620;weight;;400.0
+000620;dimensions;;1180x720x1095mm
+000620;connection;;"3/4"" BSP"
+000620;phase;Não informado;Trifásico
+000620;hz;;60
+000620;transmission;;Correia
+000653;kw;;11.0
+000653;m3min;;1.45
+000653;weight;;400.0
+000653;dimensions;;1180x720x1095mm
+000653;connection;;"3/4"" BSP"
+000653;phase;Não informado;Trifásico
+000653;hz;;60
+000653;transmission;;Correia
+007336;dimensions;1000 × 820 × 1160 mm;1000x820x1160mm
+007338;dimensions;1000 × 820 × 1160 mm;1000x820x1160mm
+002210;kw;;11.0
+002210;m3min;;1.28
+002210;weight;;400.0
+002210;dimensions;;1180x720x1095mm
+002210;connection;;"3/4"" BSP"
+002210;phase;Não informado;Trifásico
+002210;hz;;60
+002210;transmission;;Correia
+002219;kw;;11.0
+002219;m3min;;1.28
+002219;weight;;400.0
+002219;dimensions;;1180x720x1095mm
+002219;connection;;"3/4"" BSP"
+002219;phase;Não informado;Trifásico
+002219;hz;;60
+002219;transmission;;Correia
+003984;kw;;3.0
+003984;m3min;;0.33
+003984;weight;;136.0
+003984;dimensions;;760x600x900mm
+003984;connection;;"3/4"" BSP"
+003984;phase;Não informado;Monofásico
+003984;hz;;60
+003984;transmission;;Correia
+004915;kw;;3.0
+004915;m3min;;0.33
+004915;weight;;136.0
+004915;dimensions;;760x600x900mm
+004915;connection;;"3/4"" BSP"
+004915;phase;Trifásico;Monofásico
+004915;hz;;60
+004915;transmission;;Correia
+007340;dimensions;1500 × 970 × 1350 mm;1500x970x1350mm
+002230;kw;;7.5
+002230;m3min;;0.96
+002230;weight;;190.0
+002230;dimensions;;800x700x880 mm
+002230;connection;;"1.1/2"" BSP"
+002230;phase;Não informado;Trifásico
+002230;hz;;60
+002230;transmission;;Correia
+000639;kw;;11.0
+000639;m3min;;1.45
+000639;weight;;540.0
+000639;dimensions;;1704x720x1835mm
+000639;connection;;"1"""
+000639;phase;Não informado;Trifásico
+000639;hz;;60
+000639;transmission;;Correia
+000672;kw;;11.0
+000672;m3min;;1.45
+000672;weight;;540.0
+000672;dimensions;;1704x720x1835mm
+000672;connection;;"1"""
+000672;phase;Não informado;Trifásico
+000672;hz;;60
+000672;transmission;;Correia
+007342;dimensions;1600 × 1300 × 1630 mm;1600x1300x1630mm
+002215;kw;;11.0
+002215;m3min;;1.28
+002215;weight;;540.0
+002215;dimensions;;1704x720x1835mm
+002215;connection;;"1"""
+002215;phase;Não informado;Trifásico
+002215;hz;;60
+002215;transmission;;Correia
+002227;kw;;11.0
+002227;m3min;;1.28
+002227;weight;;540.0
+002227;dimensions;;1704x720x1835mm
+002227;connection;;"1"""
+002227;phase;Não informado;Trifásico
+002227;hz;;60
+002227;transmission;;Correia
+002231;pcm;None;48.0
+002231;kw;;11.0
+002231;m3min;;1.36
+002231;weight;;300.0
+002231;dimensions;;1080x750x1000mm
+002231;connection;;"3/4"" BSP"
+002231;phase;Não informado;Trifásico
+002231;hz;;60
+002231;transmission;;Direct Drive
+004825;pcm;None;48.0
+004825;kw;;11.0
+004825;m3min;;1.36
+004825;weight;;300.0
+004825;dimensions;;1080x750x1000mm
+004825;connection;;"3/4"" BSP"
+004825;phase;Não informado;Trifásico
+004825;hz;;60
+004825;transmission;;Direct Drive
+000622;kw;;15.0
+000622;m3min;;2.35
+000622;weight;;400.0
+000622;dimensions;;1180x720x1095mm
+000622;connection;;"3/4"" BSP"
+000622;phase;Não informado;Trifásico
+000622;hz;;60
+000622;transmission;;Correia
+000655;kw;;15.0
+000655;m3min;;2.35
+000655;weight;;400.0
+000655;dimensions;;1180x720x1095mm
+000655;connection;;"3/4"" BSP"
+000655;phase;Não informado;Trifásico
+000655;hz;;60
+000655;transmission;;Correia
+002232;kw;;15.0
+002232;m3min;;1.96
+002232;weight;;320.0
+002232;dimensions;;1080x750x1000mm
+002232;connection;;"3/4"" BSP"
+002232;phase;Não informado;Trifásico
+002232;hz;;60
+002232;transmission;;Direct Drive
+007344;dimensions;1600 × 1300 × 1630 mm;1600x1300x1630mm
+002211;kw;;15.0
+002211;m3min;;1.72
+002211;weight;;400.0
+002211;dimensions;;1180x720x1095mm
+002211;connection;;"3/4"" BSP"
+002211;phase;Não informado;Trifásico
+002211;hz;;60
+002211;transmission;;Correia
+002220;kw;;15.0
+002220;m3min;;1.72
+002220;weight;;400.0
+002220;dimensions;;1180x720x1095mm
+002220;connection;;"3/4"" BSP"
+002220;phase;Não informado;Trifásico
+002220;hz;;60
+002220;transmission;;Correia
+007346;dimensions;2100 × 1550 × 1970 mm;2100x1550x1970mm
+000640;kw;;15.0
+000640;m3min;;2.35
+000640;weight;;540.0
+000640;dimensions;;1704x720x1835mm
+000640;connection;;"1"""
+000640;phase;Não informado;Trifásico
+000640;hz;;60
+000640;transmission;;Correia
+000673;kw;;15.0
+000673;m3min;;2.35
+000673;weight;;540.0
+000673;dimensions;;1704x720x1835mm
+000673;connection;;"1"""
+000673;phase;Não informado;Trifásico
+000673;hz;;60
+000673;transmission;;Correia
+007544;pcm;None;38.0
+007544;kw;;7.5
+007544;m3min;;1.08
+007544;weight;;182.0
+007544;dimensions;;860x630x840mm
+007544;connection;;"3/4"" BSP"
+007544;ip;;IP 54
+007544;phase;Não informado;Trifásico
+007544;hz;;60
+007544;transmission;;Direct Drive
+007546;pcm;None;38.0
+007546;kw;;7.5
+007546;m3min;;1.08
+007546;weight;;182.0
+007546;dimensions;;860x630x840mm
+007546;connection;;"3/4"" BSP"
+007546;ip;;IP 54
+007546;phase;Não informado;Trifásico
+007546;hz;;60
+007546;transmission;;Direct Drive
+007548;kw;;11.0
+007548;m3min;;1.29
+007548;weight;;290.0
+007548;dimensions;;1080x750x1010mm
+007548;connection;;"3/4"" BSP"
+007548;ip;;IP 23
+007548;phase;Não informado;Trifásico
+007548;hz;;60
+007548;transmission;;Direct Drive
+007550;kw;;11.0
+007550;m3min;;1.29
+007550;weight;;290.0
+007550;dimensions;;1080x750x1010mm
+007550;connection;;"3/4"" BSP"
+007550;ip;;IP 23
+007550;phase;Não informado;Trifásico
+007550;hz;;60
+007550;transmission;;Direct Drive
+000641;kw;;15.0
+000641;m3min;;2.07
+000641;weight;;540.0
+000641;dimensions;;1704x720x1835mm
+000641;connection;;"1"""
+000641;phase;Não informado;Trifásico
+000641;hz;;60
+000641;transmission;;Correia
+000674;kw;;15.0
+000674;m3min;;2.07
+000674;weight;;540.0
+000674;dimensions;;1704x720x1835mm
+000674;connection;;"1"""
+000674;phase;Não informado;Trifásico
+000674;hz;;60
+000674;transmission;;Correia
+002216;kw;;15.0
+002216;m3min;;1.72
+002216;weight;;540.0
+002216;dimensions;;1704x720x1835mm
+002216;connection;;"1"""
+002216;phase;Não informado;Trifásico
+002216;hz;;60
+002216;transmission;;Correia
+002228;kw;;15.0
+002228;m3min;;1.72
+002228;weight;;540.0
+002228;dimensions;;1704x720x1835mm
+002228;connection;;"1"""
+002228;phase;Não informado;Trifásico
+002228;hz;;60
+002228;transmission;;Correia
+000626;kw;;22.0
+000626;m3min;;3.55
+000626;weight;;550.0
+000626;dimensions;;1280x760x1210mm
+000626;connection;;"1.1/4"" BSP"
+000626;phase;Não informado;Trifásico
+000626;hz;;60
+000626;transmission;;Correia
+000659;kw;;22.0
+000659;m3min;;3.55
+000659;weight;;550.0
+000659;dimensions;;1280x760x1210mm
+000659;connection;;"1.1/4"" BSP"
+000659;phase;Não informado;Trifásico
+000659;hz;;60
+000659;transmission;;Correia
+000628;kw;;22.0
+000628;m3min;;3.17
+000628;weight;;550.0
+000628;dimensions;;1280x760x1210mm
+000628;connection;;"1.1/4"" BSP"
+000628;phase;Não informado;Trifásico
+000628;hz;;60
+000628;transmission;;Correia
+000661;kw;;22.0
+000661;m3min;;3.17
+000661;weight;;550.0
+000661;dimensions;;1280x760x1210mm
+000661;connection;;"1.1/4"" BSP"
+000661;phase;Não informado;Trifásico
+000661;hz;;60
+000661;transmission;;Correia
+001440;kw;;22.0
+001440;m3min;;2.71
+001440;weight;;550.0
+001440;dimensions;;1280x760x1210mm
+001440;connection;;"1.1/4"" BSP"
+001440;phase;Não informado;Trifásico
+001440;hz;;60
+001440;transmission;;Correia
+002221;kw;;22.0
+002221;m3min;;2.71
+002221;weight;;550.0
+002221;dimensions;;1280x760x1210mm
+002221;connection;;"1.1/4"" BSP"
+002221;phase;Não informado;Trifásico
+002221;hz;;60
+002221;transmission;;Correia
+002212;kw;;30.0
+002212;m3min;;4.76
+002212;weight;;650.0
+002212;dimensions;;1350x880x1230mm
+002212;connection;;"1.1/4"" BSP"
+002212;phase;Não informado;Trifásico
+002212;hz;;60
+002212;transmission;;Correia
+002222;kw;;30.0
+002222;m3min;;4.76
+002222;weight;;650.0
+002222;dimensions;;1350x880x1230mm
+002222;connection;;"1.1/4"" BSP"
+002222;phase;Não informado;Trifásico
+002222;hz;;60
+002222;transmission;;Correia
+000922;kw;;30.0
+000922;m3min;;4.48
+000922;weight;;650.0
+000922;dimensions;;1350x880x1230mm
+000922;connection;;"1.1/4"" BSP"
+000922;phase;Não informado;Trifásico
+000922;hz;;60
+000922;transmission;;Correia
+000924;kw;;30.0
+000924;m3min;;4.48
+000924;weight;;650.0
+000924;dimensions;;1350x880x1230mm
+000924;connection;;"1.1/4"" BSP"
+000924;phase;Não informado;Trifásico
+000924;hz;;60
+000924;transmission;;Correia
+001667;kw;;30.0
+001667;m3min;;3.8
+001667;weight;;650.0
+001667;dimensions;;1350x880x1230mm
+001667;connection;;"1.1/4"" BSP"
+001667;phase;Não informado;Trifásico
+001667;hz;;60
+001667;transmission;;Correia
+002223;kw;;30.0
+002223;m3min;;3.8
+002223;weight;;650.0
+002223;dimensions;;1350x880x1230mm
+002223;connection;;"1.1/4"" BSP"
+002223;phase;Não informado;Trifásico
+002223;hz;;60
+002223;transmission;;Correia
+000927;kw;;37.0
+000927;m3min;;4.95
+000927;weight;;850.0
+000927;dimensions;;1500x970x1350mm
+000927;connection;;"11/2"""
+000927;phase;Não informado;Trifásico
+000927;hz;;60
+000927;transmission;;Correia
+002224;kw;;37.0
+002224;m3min;;4.95
+002224;weight;;850.0
+002224;dimensions;;1500x970x1350mm
+002224;connection;;"11/2"""
+002224;phase;Não informado;Trifásico
+002224;hz;;60
+002224;transmission;;Correia
+000632;kw;;37.0
+000632;m3min;;5.72
+000632;weight;;850.0
+000632;dimensions;;1500x970x1350mm
+000632;connection;;"11/2"""
+000632;phase;Não informado;Trifásico
+000632;hz;;60
+000632;transmission;;Correia
+000665;kw;;37.0
+000665;m3min;;5.72
+000665;weight;;850.0
+000665;dimensions;;1500x970x1350mm
+000665;connection;;"11/2"""
+000665;phase;Não informado;Trifásico
+000665;hz;;60
+000665;transmission;;Correia
+000630;kw;;37.0
+000630;m3min;;6.44
+000630;weight;;850.0
+000630;dimensions;;1500x970x1350mm
+000630;connection;;"1.1/2"" BSP"
+000630;phase;Não informado;Trifásico
+000630;hz;;60
+000630;transmission;;Correia
+000663;kw;;37.0
+000663;m3min;;6.44
+000663;weight;;850.0
+000663;dimensions;;1500x970x1350mm
+000663;connection;;"1.1/2"" BSP"
+000663;phase;Não informado;Trifásico
+000663;hz;;60
+000663;transmission;;Correia
+000624;kw;;15.0
+000624;m3min;;2.07
+000624;weight;;400.0
+000624;dimensions;;1180x720x1095mm
+000624;connection;;"3/4"" BSP"
+000624;phase;Não informado;Trifásico
+000624;hz;;60
+000624;transmission;;Correia
+000657;kw;;15.0
+000657;m3min;;2.07
+000657;weight;;400.0
+000657;dimensions;;1180x720x1095mm
+000657;connection;;"3/4"" BSP"
+000657;phase;Não informado;Trifásico
+000657;hz;;60
+000657;transmission;;Correia
+003778;kw;;3.0
+003778;m3min;;0.33
+003778;weight;;198.0
+003778;dimensions;;1000x680x1430mm
+003778;connection;;"1"""
+003778;phase;Não informado;Monofásico
+003778;hz;;60
+003778;transmission;;Correia
+006055;kw;;3.0
+006055;m3min;;0.33
+006055;weight;;198.0
+006055;dimensions;;1000x680x1430mm
+006055;connection;;"1"""
+006055;phase;Trifásico;Monofásico
+006055;hz;;60
+006055;transmission;;Correia
+004823;kw;;22.0
+004823;m3min;;2.95
+004823;weight;;430.0
+004823;dimensions;;1280x850x1160mm
+004823;connection;;"1"""
+004823;phase;Não informado;Trifásico
+004823;hz;;60
+004823;transmission;;Direct Drive
+004827;kw;;22.0
+004827;m3min;;2.95
+004827;weight;;430.0
+004827;dimensions;;1280x850x1160mm
+004827;connection;;"1"""
+004827;phase;Não informado;Trifásico
+004827;hz;;60
+004827;transmission;;Direct Drive
+004828;kw;;30.0
+004828;m3min;;4.41
+004828;weight;;560.0
+004828;dimensions;;1400x1000x1290mm
+004828;connection;;"1.1/2"""
+004828;phase;Não informado;Trifásico
+004828;hz;;60
+004828;transmission;;Direct Drive
+004829;kw;;30.0
+004829;m3min;;4.41
+004829;weight;;560.0
+004829;dimensions;;1400x1000x1290mm
+004829;connection;;"1.1/2"""
+004829;phase;Não informado;Trifásico
+004829;hz;;60
+004829;transmission;;Direct Drive
+004660;m3min;;5.62
+004660;weight;750;525.0
+004660;dimensions;1000 × 1280 × 1290 mm;1400x1000x1290mm
+004660;connection;"1 1/2"" BSP";"11/2"""
+004660;ip;IP55;N/A
+004660;phase;Não informado;Trifásico
+004660;transmission;;Direct Drive
+006007;m3min;;8.58
+006007;dimensions;1680 × 1150 × 1440 mm;1680x1150x1440mm
+006007;connection;"2"" BSP";"2"""
+006007;ip;IP55;N/A
+006007;phase;Não informado;Trifásico
+006007;transmission;;Direct Drive
+009829;pcm;None;303.0
+009829;kw;;55.0
+009829;m3min;;8.58
+009829;weight;;810.0
+009829;dimensions;;1680x1150x1440mm
+009829;connection;;"2"""
+009829;ip;;N/A
+009829;phase;Não informado;Trifásico
+009829;hz;;60
+009829;transmission;;Direct Drive
+006748;pcm;390;399.0
+006748;m3min;;11.03
+006748;dimensions;1840 × 1230 × 1570 mm;1840X1230X1570mm
+006748;connection;"2"" BSP";"2"""
+006748;ip;IP55;N/A
+006748;phase;Não informado;Trifásico
+006748;transmission;;Direct Drive
+009831;pcm;None;399.0
+009831;kw;;75.0
+009831;m3min;;11.03
+009831;weight;;1200.0
+009831;dimensions;;1840X1230X1570mm
+009831;connection;;"2"""
+009831;ip;;N/A
+009831;phase;Não informado;Trifásico
+009831;hz;;60
+009831;transmission;;Direct Drive
+007568;kw;;30.0
+007568;m3min;;4.02
+007568;weight;;415.0
+007568;dimensions;;1250x1000x1390mm
+007568;connection;;"1.1/2"""
+007568;ip;;IP 23
+007568;phase;Não informado;Trifásico
+007568;hz;;60
+007568;transmission;;Direct Coupling
+007570;kw;;30.0
+007570;m3min;;4.02
+007570;weight;;415.0
+007570;dimensions;;1250x1000x1390mm
+007570;connection;;"1.1/2"""
+007570;ip;;IP 23
+007570;phase;Não informado;Trifásico
+007570;hz;;60
+007570;transmission;;Direct Coupling
+007626;kw;;7.5
+007626;m3min;;0.98
+007626;weight;;125.0
+007626;dimensions;;860x630x840mm
+007626;connection;;"3/4"" BSP"
+007626;ip;;IP 23
+007626;phase;Não informado;Trifásico
+007626;hz;;60
+007626;transmission;;Direct Coupling
+008565;kw;;7.5
+008565;m3min;;0.98
+008565;weight;;125.0
+008565;dimensions;;860x630x840mm
+008565;connection;;"3/4"" BSP"
+008565;ip;;IP 23
+008565;phase;Não informado;Trifásico
+008565;hz;;60
+008565;transmission;;Direct Coupling
+007285;pcm;None;34.0
+007285;kw;;7.5
+007285;m3min;;0.96
+007285;weight;;305.0
+007285;dimensions;;1220x750x1610mm
+007285;connection;;"1"""
+007285;phase;Não informado;Trifásico
+007285;hz;;60
+007285;transmission;;Correia
+007286;pcm;None;34.0
+007286;kw;;7.5
+007286;m3min;;0.96
+007286;weight;;305.0
+007286;dimensions;;1220x750x1610mm
+007286;connection;;"1"""
+007286;phase;Não informado;Trifásico
+007286;hz;;60
+007286;transmission;;Correia
+007560;kw;;22.0
+007560;m3min;;3.1
+007560;weight;;293.0
+007560;dimensions;;1120x880x1200mm
+007560;connection;;"1"""
+007560;ip;;IP 23
+007560;phase;Não informado;Trifásico
+007560;hz;;60
+007560;transmission;;Direct Coupling
+007562;kw;;22.0
+007562;m3min;;3.1
+007562;weight;;293.0
+007562;dimensions;;1120x880x1200mm
+007562;connection;;"1"""
+007562;ip;;IP 23
+007562;phase;Não informado;Trifásico
+007562;hz;;60
+007562;transmission;;Direct Coupling
+007287;pcm;None;48.0
+007287;kw;;11.0
+007287;m3min;;1.36
+007287;weight;;464.0
+007287;dimensions;;1704x750x1735mm
+007287;connection;;"1"""
+007287;phase;Não informado;Trifásico
+007287;hz;;60
+007287;transmission;;Direct Drive
+007288;pcm;None;48.0
+007288;kw;;11.0
+007288;m3min;;1.36
+007288;weight;;464.0
+007288;dimensions;;1704x750x1735mm
+007288;connection;;"1"""
+007288;phase;Não informado;Trifásico
+007288;hz;;60
+007288;transmission;;Direct Drive
+007289;pcm;None;69.0
+007289;kw;;15.0
+007289;m3min;;1.96
+007289;weight;;484.0
+007289;dimensions;;1704x750x1735mm
+007289;connection;;"1"""
+007289;phase;Não informado;Trifásico
+007289;hz;;60
+007289;transmission;;Direct Drive
+007290;pcm;None;69.0
+007290;kw;;15.0
+007290;m3min;;1.96
+007290;weight;;484.0
+007290;dimensions;;1704x750x1735mm
+007290;connection;;"1"""
+007290;phase;Não informado;Trifásico
+007290;hz;;60
+007290;transmission;;Direct Drive
+006718;m3min;;3.1
+006718;weight;430;380.0
+006718;dimensions;1280 × 850 × 1160 mm;1280x850x1160mm
+006718;connection;"1"" BSP";"1"""
+006718;ip;IP55;N/A
+006718;phase;Não informado;Trifásico
+006718;transmission;;Direct Drive
+006720;m3min;;3.1
+006720;weight;430;380.0
+006720;dimensions;1280 × 850 × 1160 mm;1280x850x1160mm
+006720;connection;"1"" BSP";"1"""
+006720;ip;IP55;N/A
+006720;phase;Não informado;Trifásico
+006720;transmission;;Direct Drive
+006722;m3min;;4.54
+006722;weight;560;490.0
+006722;dimensions;1400 × 1000 × 1290 mm;1400x1000x1290mm
+006722;connection;"1 1/2"" BSP";"1 1/2"""
+006722;ip;IP55;N/A
+006722;phase;Não informado;Trifásico
+006722;transmission;;Direct Drive
+006724;m3min;;4.54
+006724;weight;560;490.0
+006724;dimensions;1400 × 1000 × 1290 mm;1400x1000x1290mm
+006724;connection;"1 1/2"" BSP";"1 1/2"""
+006724;ip;IP55;N/A
+006724;phase;Não informado;Trifásico
+006724;transmission;;Direct Drive
+007177;m3min;;16.6
+007177;dimensions;1470 × 2260 × 1840 mm;2260x1470x1840mm
+007177;connection;"2 1/2"" BSP";"2.1/2"""
+007177;ip;IP55;N/A
+007177;phase;Não informado;Trifásico
+007177;transmission;;Direct Drive
+09833;pcm;None;586.0
+09833;kw;;110.0
+09833;m3min;;16.6
+09833;weight;;1900.0
+09833;dimensions;;2260x1470x1840mm
+09833;connection;;"2.1/2"""
+09833;ip;;N/A
+09833;phase;Não informado;Trifásico
+09833;hz;;60
+09833;transmission;;Direct Drive
+004296;kw;;5.5
+004296;m3min;;0.69
+004296;weight;;345.0
+004296;dimensions;;1220x685x1580mm
+004296;connection;;"1"""
+004296;phase;Não informado;Trifásico
+004296;hz;;60
+004296;transmission;;Correia
+004299;kw;;5.5
+004299;m3min;;0.69
+004299;weight;;345.0
+004299;dimensions;;1220x685x1580mm
+004299;connection;;"1"""
+004299;phase;Não informado;Trifásico
+004299;hz;;60
+004299;transmission;;Correia
+004269;kw;;7.5
+004269;m3min;;1.11
+004269;weight;;345.0
+004269;dimensions;;1220x685x1580mm
+004269;connection;;"1"""
+004269;phase;Não informado;Trifásico
+004269;hz;;60
+004269;transmission;;Correia
+004302;kw;;7.5
+004302;m3min;;1.11
+004302;weight;;345.0
+004302;dimensions;;1220x685x1580mm
+004302;connection;;"1"""
+004302;phase;Não informado;Trifásico
+004302;hz;;60
+004302;transmission;;Correia
+002209;kw;;7.5
+002209;m3min;;0.81
+002209;weight;;223.0
+002209;dimensions;;940x600x850mm
+002209;connection;;"3/4"""
+002209;phase;Não informado;Trifásico
+002209;hz;;60
+002209;transmission;;Correia
+002218;kw;;7.5
+002218;m3min;;0.81
+002218;weight;;223.0
+002218;dimensions;;940x600x850mm
+002218;connection;;"3/4"""
+002218;phase;Não informado;Trifásico
+002218;hz;;60
+002218;transmission;;Correia
+002208;kw;;5.5
+002208;m3min;;0.62
+002208;weight;;223.0
+002208;dimensions;;940x600x850mm
+002208;connection;;"3/4"""
+002208;phase;Não informado;Trifásico
+002208;hz;;60
+002208;transmission;;Correia
+002217;kw;;5.5
+002217;m3min;;0.62
+002217;weight;;223.0
+002217;dimensions;;940x600x850mm
+002217;connection;;"3/4"""
+002217;phase;Não informado;Trifásico
+002217;hz;;60
+002217;transmission;;Correia
+000616;kw;;7.5
+000616;m3min;;1.0
+000616;weight;;223.0
+000616;dimensions;;940x600x850mm
+000616;connection;;"3/4"""
+000616;phase;Não informado;Trifásico
+000616;hz;;60
+000616;transmission;;Correia
+000649;kw;;7.5
+000649;m3min;;1.0
+000649;weight;;223.0
+000649;dimensions;;940x600x850mm
+000649;connection;;"3/4"""
+000649;phase;Não informado;Trifásico
+000649;hz;;60
+000649;transmission;;Correia
+004242;kw;;5.5
+004242;m3min;;0.79
+004242;weight;;345.0
+004242;dimensions;;1200x710x1580mm
+004242;connection;;"3/4"""
+004242;phase;Não informado;Trifásico
+004242;hz;;60
+004242;transmission;;Correia
+004298;kw;;5.5
+004298;m3min;;0.79
+004298;weight;;345.0
+004298;dimensions;;1200x710x1580mm
+004298;connection;;"3/4"""
+004298;phase;Não informado;Trifásico
+004298;hz;;60
+004298;transmission;;Correia
+000614;kw;;7.5
+000614;m3min;;1.11
+000614;weight;;223.0
+000614;dimensions;;940x600x850mm
+000614;connection;;"3/4"""
+000614;phase;Não informado;Trifásico
+000614;hz;;60
+000614;transmission;;Correia
+000647;kw;;7.5
+000647;m3min;;1.11
+000647;weight;;223.0
+000647;dimensions;;940x600x850mm
+000647;connection;;"3/4"""
+000647;phase;Não informado;Trifásico
+000647;hz;;60
+000647;transmission;;Correia
+004297;kw;;5.5
+004297;m3min;;0.62
+004297;weight;;345.0
+004297;dimensions;;1220x685x1580mm
+004297;connection;;"1"""
+004297;phase;Não informado;Trifásico
+004297;hz;;60
+004297;transmission;;Correia
+004300;kw;;5.5
+004300;m3min;;0.62
+004300;weight;;345.0
+004300;dimensions;;1220x685x1580mm
+004300;connection;;"1"""
+004300;phase;Não informado;Trifásico
+004300;hz;;60
+004300;transmission;;Correia
+009758;pcm;None;38.0
+009758;kw;;7.5
+009758;m3min;;1.08
+009758;weight;;298.0
+009758;dimensions;;1220x700x1570mm
+009758;connection;;"1"""
+009758;ip;;IP 54
+009758;phase;Não informado;Trifásico
+009758;hz;;60
+009758;transmission;;Direct Drive
+009759;pcm;None;38.0
+009759;kw;;7.5
+009759;m3min;;1.08
+009759;weight;;298.0
+009759;dimensions;;1220x700x1570mm
+009759;connection;;"1"""
+009759;ip;;IP 54
+009759;phase;Não informado;Trifásico
+009759;hz;;60
+009759;transmission;;Direct Drive
+009764;pcm;None;35.0
+009764;kw;;7.5
+009764;m3min;;0.98
+009764;weight;;241.0
+009764;dimensions;;1220x700x1570mm
+009764;connection;;"1"""
+009764;ip;;IP 23
+009764;phase;Não informado;Trifásico
+009764;hz;;60
+009764;transmission;;Direct Coupling
+009765;pcm;None;35.0
+009765;kw;;7.5
+009765;m3min;;0.98
+009765;weight;;241.0
+009765;dimensions;;1220x700x1570mm
+009765;connection;;"1"""
+009765;ip;;IP 23
+009765;phase;Não informado;Trifásico
+009765;hz;;60
+009765;transmission;;Direct Coupling
+009766;pcm;None;48.0
+009766;kw;;11.0
+009766;m3min;;1.37
+009766;weight;;380.0
+009766;dimensions;;1704x750x1750mm
+009766;connection;;"1"""
+009766;ip;;IP 23
+009766;phase;Não informado;Trifásico
+009766;hz;;60
+009766;transmission;;Direct Coupling
+009767;pcm;None;48.0
+009767;kw;;11.0
+009767;m3min;;1.37
+009767;weight;;380.0
+009767;dimensions;;1704x750x1750mm
+009767;connection;;"1"""
+009767;ip;;IP 23
+009767;phase;Não informado;Trifásico
+009767;hz;;60
+009767;transmission;;Direct Coupling
+008838;dimensions;1080 × 750 × 1010 mm;1080x750x1010mm
+008840;dimensions;1080 × 750 × 1010 mm;1080x750x1010mm
+008842;pcm;None;65.0
+008842;kw;;15.0
+008842;m3min;;1.85
+008842;weight;;218.0
+008842;dimensions;;1080x750x1010mm
+008842;connection;;"3/4"" BSP"
+008842;ip;;IP 23
+008842;phase;Não informado;Trifásico
+008842;hz;;60
+008842;transmission;;Direct Coupling
+008844;pcm;None;65.0
+008844;kw;;15.0
+008844;m3min;;1.85
+008844;weight;;218.0
+008844;dimensions;;1080x750x1010mm
+008844;connection;;"3/4"" BSP"
+008844;ip;;IP 23
+008844;phase;Não informado;Trifásico
+008844;hz;;60
+008844;transmission;;Direct Coupling
+007226;pcm;None;970.0
+007226;kw;;160.0
+007226;m3min;;27.47
+007226;weight;;3100.0
+007226;dimensions;;2560x1620x1920mm
+007226;connection;;"3"""
+007226;ip;;N/A
+007226;phase;Não informado;Trifásico
+007226;hz;;60
+007226;transmission;;Direct Drive
+009835;pcm;None;970.0
+009835;kw;;160.0
+009835;m3min;;27.47
+009835;weight;;3100.0
+009835;dimensions;;2560x1620x1920mm
+009835;connection;;"3"""
+009835;ip;;N/A
+009835;phase;Não informado;Trifásico
+009835;hz;;60
+009835;transmission;;Direct Drive
+11070;pcm;None;339.0
+11070;kw;;55.0
+11070;m3min;;9.6
+11070;weight;;810.0
+11070;dimensions;;1680x1150x1440mm
+11070;connection;;"2"""
+11070;ip;;N/A
+11070;phase;Não informado;Trifásico
+11070;hz;;60
+11070;transmission;;Direct Drive
+11078;pcm;None;427.0
+11078;kw;;75.0
+11078;m3min;;12.1
+11078;weight;;1200.0
+11078;dimensions;;1840X1230X1570mm
+11078;connection;;"2"""
+11078;ip;;N/A
+11078;phase;Não informado;Trifásico
+11078;hz;;60
+11078;transmission;;Direct Drive

@@ -1,0 +1,23 @@
+Duplicidade de página/código: 000709 — Elemento Filtrante Pós 92pcm Super Fino; mantida primeira página ativa.
+Conflito de identificação: 008036 | Compressor de Parafuso 30hp 16bar – Techto Platinum TBI 30 | COMPR.AR PLATINUM TBI 30HP 380V 60HZ 10 BAR | HP=30.0, bar=16.0, tanque=None, tensão=380; registro técnico não alterado.
+Duplicidade de página/código: 638 — Compressor de Parafuso Sobre Reservatório 15hp 8bar - Techto Platinum TB 15; mantida primeira página ativa.
+Duplicidade de página/código: 671 — Compressor de Parafuso Sobre Reservatório 15hp 8bar - Techto Platinum TB 15; mantida primeira página ativa.
+Duplicidade de página/código: 702 — Filtro Coalescente Pós 240pcm Super Fino; mantida primeira página ativa.
+Duplicidade de página/código: 004296 — Compressor de Parafuso Sobre Reservatório 7.5hp 10bar – Techto Platinum TB 7.5; mantida primeira página ativa.
+Duplicidade de página/código: 004299 — Compressor de Parafuso Sobre Reservatório 7.5hp 10bar – Techto Platinum TB 7.5; mantida primeira página ativa.
+Conflito de identificação: 009760 | Compressor de Parafuso 15hp 10bar 360L – Techto Autentic AT 15HP | AT 15HP 220V 60HZ 15 BAR | HP=15.0, bar=10.0, tanque=360, tensão=220; registro técnico não alterado.
+Conflito de identificação: 009761 | Compressor de Parafuso 15hp 10bar 360L – Techto Autentic AT 15HP | AT 15HP 380V 60HZ 15 BAR | HP=15.0, bar=10.0, tanque=360, tensão=380; registro técnico não alterado.
+Conflito de identificação: 009762 | Compressor de Parafuso 20hp 10bar 360L – Techto Autentic AT 20HP | AT 20HP 220V 60HZ 20 BAR | HP=20.0, bar=10.0, tanque=360, tensão=220; registro técnico não alterado.
+Conflito de identificação: 009763 | Compressor de Parafuso 20hp 10bar 360L – Techto Autentic AT 20HP | AT 20HP 380V 60HZ 20 BAR | HP=20.0, bar=10.0, tanque=360, tensão=380; registro técnico não alterado.
+Conflito de identificação: 009768 | Compressor de Parafuso 20hp 10bar 360L – Techto Autentic ATI 20HP | ATI 20HP 220V 60HZ 10 BAR 360L | HP=10.0, bar=10.0, tanque=360, tensão=220; registro técnico não alterado.
+Conflito de identificação: 009769 | Compressor de Parafuso 20hp 10bar 360L – Techto Autentic ATI 20HP | ATI 20HP 380V 60HZ 10 BAR 360L | HP=10.0, bar=10.0, tanque=360, tensão=380; registro técnico não alterado.
+Página inativa ignorada: Compressor de Parafuso 7.5hp 8bar – Techto Platinum TB 7.5
+
+Compressores sem vazão:
+008036 COMPR.AR PLATINUM TBI 30 380V 60HZ 16 BAR IMÃ PERMANENTE
+009760 COMPR.AR AUTENTIC AT 15HP RCH 360L 220V 60HZ 10 BAR
+009761 COMPR.AR AUTENTIC AT 15HP RCH 360L 380V 60HZ 10 BAR
+009762 COMPR.AR AUTENTIC AT 20HP RCH 360L 220V 60HZ 10 BAR
+009768 COMPR.AR AUTENTIC ATI 20HP RCH 360L 220V 60HZ 10 BAR MIP
+009763 COMPR.AR AUTENTIC AT 20HP RCH 360L 380V 60HZ 10 BAR
+009769 COMPR.AR AUTENTIC ATI 20HP RCH 360L 380V 60HZ 10 BAR MIP
