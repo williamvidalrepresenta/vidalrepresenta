@@ -1,0 +1,31 @@
+// Showroom independente, sem dependências externas.
+window.renderPresto = function(){
+ const groups=window.prestoCatalogo, pdf='documentos/presto/catalogo-geral-2026.pdf';
+ const dimensions=window.prestoImageDimensions||{};
+ const imageAttrs=src=>{const d=dimensions[src];return d?`width="${d[0]}" height="${d[1]}" style="aspect-ratio:${d[0]}/${d[1]}"`:''};
+ const family=f=>`<article class="presto-family" id="${f.id}"><div class="presto-family-head"><h3>${f.nome}</h3><a class="presto-link" href="${pdf}#page=${f.pagina}" target="_blank" rel="noopener">Ver modelos e especificações</a></div><div class="presto-gallery">${f.imagens.map(src=>`<button type="button" class="presto-photo" data-photo="${src}" aria-label="Ampliar imagem de ${f.nome}"><img loading="lazy" ${imageAttrs(src)} src="${src}" alt="Material oficial Presto — ${f.nome}"></button>`).join('')}</div></article>`;
+ const docs=[['Catálogo geral','p01.webp',pdf,'92 páginas'],['Mini catálogo','mini.webp','documentos/presto/mini-catalogo-2026.pdf','12 páginas']];
+ return `<section class="presto-hero"><div class="wrap"><div class="crumb"><a href="../index.html">Início</a> / Presto</div><div class="presto-hero-grid"><div><h1><img src="imagens/presto.png" alt="Presto Sistemas de Organização"></h1><p>Soluções de armazenamento e organização.</p><a href="#presto-showroom" class="presto-hero-link">Explorar catálogo</a></div><img class="presto-hero-art" src="imagens/presto-catalogo/p03.webp" alt="Ambiente de oficina organizado com produtos Presto"></div></div></section><section class="wrap presto-showroom" id="presto-showroom"><aside class="presto-rail"><a class="presto-quick" href="#presto-documentos">Catálogos e links</a><div class="presto-sidebar"><label class="presto-search-label" for="presto-search">Pesquisar</label><input id="presto-search" type="search" placeholder="Produto ou categoria" autocomplete="off"><div class="presto-index-title">Categorias</div><nav aria-label="Categorias Presto">${groups.map(g=>`<div class="presto-nav-group"><a class="presto-nav-title" href="#${g.id}">${g.nome}</a>${g.familias.map(f=>`<a class="presto-nav-sub" href="#${f.id}">${f.nome}</a>`).join('')}</div>`).join('')}</nav></div></aside><div class="presto-content"><h2>Explore as soluções</h2><p class="presto-empty" hidden>Nenhuma família encontrada. Tente outro termo.</p>${groups.map(g=>`<section class="presto-group" id="${g.id}"><h2>${g.nome}</h2>${g.familias.map(family).join('')}</section>`).join('')}</div></section><section class="presto-documents" id="presto-documentos"><div class="wrap"><h2>Catálogos Presto</h2><div class="presto-doc-grid">${docs.map(([name,img,link,pages])=>`<article class="presto-doc"><img loading="lazy" src="imagens/presto-catalogo/${img}" alt="Capa ${name}"><div><h3>${name}</h3><p>2026 · ${pages}</p><div class="presto-doc-actions"><a class="presto-link" href="${link}" target="_blank" rel="noopener">Visualizar</a><a class="presto-link secondary" href="${link}" download>Baixar PDF</a></div></div></article>`).join('')}</div><div class="presto-social"><a href="https://prestoorganiza.com.br/" target="_blank" rel="noopener noreferrer">Site oficial</a><a href="https://www.instagram.com/prestoorganiza/?hl=pt-br" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.youtube.com/PrestoIndustrial" target="_blank" rel="noopener noreferrer">YouTube</a></div></div></section><button class="presto-top" type="button" aria-label="Voltar ao topo" title="Voltar ao topo" hidden><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l7-7 7 7M12 5v14"/></svg></button><dialog class="presto-lightbox" aria-label="Imagem ampliada"><button type="button" aria-label="Fechar imagem">Fechar ×</button><img alt="Material oficial Presto ampliado"></dialog>`;
+};
+window.initPresto=function(){
+ const box=document.querySelector('.presto-lightbox'); if(!box)return;
+ document.querySelectorAll('.presto-photo').forEach(b=>b.addEventListener('click',()=>{box.querySelector('img').src=b.dataset.photo;box.showModal()}));
+ box.querySelector('button').addEventListener('click',()=>box.close());box.addEventListener('click',e=>{if(e.target===box)box.close()});
+ const rail=document.querySelector('.presto-rail'), search=document.querySelector('#presto-search');
+ const top=document.querySelector('.presto-top');
+ const updateTop=()=>top.hidden=window.scrollY<300;
+ window.addEventListener('scroll',updateTop,{passive:true});updateTop();
+ top.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+ const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const index=window.prestoSearchIndex||{};
+ search.addEventListener('input',()=>{
+  const terms=normalize(search.value.trim()).split(/\s+/).filter(Boolean);let count=0;
+  for(const g of window.prestoCatalogo){let found=0;
+   for(const f of g.familias){const hay=normalize([g.nome,f.nome,f.palavras||'',index[f.id]||''].join(' '));const match=terms.every(t=>hay.includes(t));document.getElementById(f.id).hidden=!match;rail.querySelector(`a[href="#${f.id}"]`).hidden=!match;if(match)found++;}
+   document.getElementById(g.id).hidden=!found;rail.querySelector(`a[href="#${g.id}"]`).parentElement.hidden=!found;count+=found;
+  }document.querySelector('.presto-empty').hidden=!!count;
+ });
+ document.querySelectorAll('.presto-rail a, .presto-hero-link').forEach(a=>a.addEventListener('click',e=>{const dest=document.getElementById(a.hash.slice(1));if(!dest)return;e.preventDefault();const mobile=matchMedia('(max-width:760px)').matches;const offset=mobile&&dest.closest('.presto-content')?rail.getBoundingClientRect().height+12:20;window.scrollTo({top:dest.getBoundingClientRect().top+window.scrollY-offset,behavior:'smooth'});}));
+ const links=[...document.querySelectorAll('.presto-nav-sub')];
+ if('IntersectionObserver' in window){const obs=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.hash==='#'+entry.target.id));}}},{rootMargin:'-10% 0px -65% 0px'});document.querySelectorAll('.presto-family').forEach(el=>obs.observe(el));}
+};
